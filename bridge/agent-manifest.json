@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "siu_guidelines_reference"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "siu_guidelines_reference",
+      "front_man": "siu_reference_agent",
+      "aliases": [
+        "siu_guidelines_reference"
+      ],
+      "url": "siu_guidelines_reference"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "siu_guidelines_reference",
+  "front_man": "siu_reference_agent",
+  "available": false,
+  "reason": "Static GitHub Pages bundle."
+}

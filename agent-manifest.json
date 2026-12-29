@@ -1,0 +1,74 @@
+{
+  "brand": "AXIORETH UK SIU Claims Guidelines Reference",
+  "networks": [
+    {
+      "name": "siu_guidelines_reference",
+      "front_man": "siu_reference_agent",
+      "hocon": "./siu_guidelines_reference.network.json",
+      "description": "Public reference agent providing UK insurance fraud benchmarks (ABI 2025) and standard SIU escalation criteria for linked claims-triage agentic websites.",
+      "tags": [
+        "agentified-website",
+        "insurance",
+        "siu-guidelines"
+      ],
+      "sample_queries": [
+        "What are the verified UK insurance fraud figures from ABI 2025?",
+        "What thresholds trigger a standard SIU escalation review?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Reference-only agentic site serving linked callers."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "siu_guidelines_reference",
+    "front_man": "siu_reference_agent",
+    "available": false,
+    "reason": "Static GitHub Pages bundle."
+  },
+  "theme": {
+    "primary": "#0f766e"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "siu_guidelines_reference",
+        "front_man": "siu_reference_agent",
+        "aliases": [
+          "siu_guidelines_reference"
+        ],
+        "url": "siu_guidelines_reference"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_siu_guidelines"
+    ]
+  }
+}
