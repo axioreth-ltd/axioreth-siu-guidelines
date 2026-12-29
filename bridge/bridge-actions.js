@@ -21,6 +21,7 @@ export function registerActions(actions) {
     name: "get_siu_guidelines",
     description: "Read published UK insurance fraud statistics (ABI 2025, LexisNexis 2023) and AXIORETH's illustrative SIU escalation checklist, items C1-C5 (not an official UK SIU guideline).",
     effect: "read",
+    availability: "bridge",
     allowedCallers: ["https://axioreth-ltd.github.io", "http://127.0.0.1:18450", "http://localhost:18450"],
     inputSchema: { type: "object", properties: {}, additionalProperties: false },
     execute: () => GUIDELINES
