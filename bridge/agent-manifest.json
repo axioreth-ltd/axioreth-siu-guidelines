@@ -6,6 +6,9 @@
   ],
   "actions": {
     "version": 1,
-    "module": "./bridge-actions.js"
+    "module": "./bridge-actions.js",
+    "agentTools": [
+      "get_siu_guidelines"
+    ]
   }
 }
