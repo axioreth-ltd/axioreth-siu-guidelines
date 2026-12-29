@@ -5,12 +5,13 @@ const GUIDELINES = {
     "LexisNexis (2023): 95% of 254 surveyed UK financial firms reported rising compliance screening costs."
   ],
   "siu_escalation_checklist": [
-    { "id": "C1", "item": "Claim amount is at least 5× the batch median." },
-    { "id": "C2", "item": "Claim reported 30 or more days after the incident (late report)." },
-    { "id": "C3", "item": "Claimant has 2 or more prior claims." },
-    { "id": "C4", "item": "High-value claim (for example a total loss) reported within 1 day of the incident, or shortly after the policy started." },
-    { "id": "C5", "item": "A human SIU analyst reviews every escalated claim before any payout hold or denial; automated triage sets priority only." }
+    "C1: Claim amount is at least 5x the batch median.",
+    "C2: Claim reported 30 or more days after the incident (late report).",
+    "C3: Claimant has 2 or more prior claims.",
+    "C4: High-value claim (for example a total loss) reported within 1 day of the incident, or shortly after the policy started.",
+    "C5: A human SIU analyst reviews every escalated claim before any payout hold or denial; automated triage sets priority only."
   ],
+  "reply_format": "Quote each checklist line verbatim, exactly as written above, including its C-number. Do not paraphrase, renumber or summarise the items.",
   "checklist_label": "AXIORETH illustrative escalation checklist (items C1-C5); a triage heuristic, not an official threshold.",
   "disclaimer": "Informational reference for triage prioritisation only; not legal or regulatory advice."
 };
