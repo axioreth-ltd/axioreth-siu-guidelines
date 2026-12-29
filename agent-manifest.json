@@ -5,15 +5,15 @@
       "name": "siu_guidelines_reference",
       "front_man": "siu_reference_agent",
       "hocon": "./siu_guidelines_reference.network.json",
-      "description": "Public reference agent providing UK insurance fraud benchmarks (ABI 2025) and standard SIU escalation criteria for linked claims-triage agentic websites.",
+      "description": "Illustrative AXIORETH reference agent providing published UK insurance fraud benchmarks (ABI 2025) and AXIORETH's own illustrative SIU escalation checklist (not an official UK SIU guideline) for linked claims-triage agentic websites.",
       "tags": [
         "agentified-website",
         "insurance",
         "siu-guidelines"
       ],
       "sample_queries": [
-        "What are the verified UK insurance fraud figures from ABI 2025?",
-        "What thresholds trigger a standard SIU escalation review?"
+        "What are the published UK insurance fraud figures from ABI 2025?",
+        "What illustrative thresholds does AXIORETH use to prioritise SIU escalation review?"
       ]
     }
   ],

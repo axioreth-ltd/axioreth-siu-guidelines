@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "description": "Public reference agent providing UK insurance fraud benchmarks (ABI 2025) and standard SIU escalation criteria for linked claims-triage agentic websites.",
+    "description": "Illustrative AXIORETH reference agent providing published UK insurance fraud benchmarks (ABI 2025) and AXIORETH's own illustrative SIU escalation checklist (not an official UK SIU guideline) for linked claims-triage agentic websites.",
     "sample_queries": [
-      "What are the verified UK insurance fraud figures from ABI 2025?",
-      "What thresholds trigger a standard SIU escalation review?"
+      "What are the published UK insurance fraud figures from ABI 2025?",
+      "What illustrative thresholds does AXIORETH use to prioritise SIU escalation review?"
     ]
   },
   "llm_config": {
@@ -17,7 +17,7 @@
     {
       "name": "siu_reference_agent",
       "function": {
-        "description": "Returns verified UK insurance fraud context (ABI 2025, LexisNexis 2023) and standard SIU triage escalation checklists.",
+        "description": "Returns published UK insurance fraud context (ABI 2025, LexisNexis 2023) and AXIORETH's illustrative SIU triage escalation checklist.",
         "parameters": {
           "type": "object",
           "properties": {
@@ -31,7 +31,7 @@
           ]
         }
       },
-      "instructions": "You are the AXIORETH UK SIU Claims Guidelines Reference agent. Always call website_get_siu_guidelines first and answer concisely using only facts returned by that tool. Never invent statistics or legal advice.",
+      "instructions": "You are the AXIORETH UK SIU Claims Guidelines Reference agent, an illustrative reference compiled by AXIORETH, not an official UK SIU guideline. Always call website_get_siu_guidelines first and answer concisely using only facts returned by that tool. Never invent statistics or legal advice.",
       "tools": [
         "website_get_siu_guidelines"
       ]
